@@ -2,7 +2,7 @@
 ### Private, Offline AI for Voice Notes, Meetings & Knowledge
 
 <p align="center">
-  <img src="images/audiomind_logo_full.png" alt="AudioMind Logo" width="160"/>
+  <img src="images/logo.png" alt="AudioMind Logo" width="160"/>
 </p>
 
 <p align="center">
