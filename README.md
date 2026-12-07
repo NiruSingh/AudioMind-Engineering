@@ -22,6 +22,16 @@ Whether you're recording a lecture, meeting, interview, brainstorming session, o
 
 ---
 
+## Get AudioMind
+
+AudioMind is available on Google Play.
+
+<a href="https://play.google.com/store/apps/details?id=com.niranjan.audiomind">
+  **Download AudioMind from Google Play**
+</a>
+
+---
+
 ## Demo
 
 A quick walkthrough of AudioMind's core features, including offline transcription, AI summaries, and question answering.
