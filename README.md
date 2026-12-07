@@ -27,7 +27,7 @@ Whether you're recording a lecture, meeting, interview, brainstorming session, o
 AudioMind is available on Google Play.
 
 <a href="https://play.google.com/store/apps/details?id=com.niranjan.audiomind">
-  **Download AudioMind from Google Play**
+  Download AudioMind from Google Play
 </a>
 
 ---
